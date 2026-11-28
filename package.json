@@ -2,7 +2,7 @@
   "name": "learn-api",
   "displayName": "Learn API",
   "description": "Add a tutor that teaches to your app with the Learn API. Your coding assistant gets the guide, the contract and the verified kits, plus a test turn with your own key.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "publisher": "foreverlearning",
   "license": "MIT",
   "type": "module",
@@ -125,7 +125,7 @@
     "inspect": "node scripts/inspect-vsix.mjs"
   },
   "devDependencies": {
-    "@foreverlearning/learn-mcp": "0.1.1",
+    "@foreverlearning/learn-mcp": "0.1.2",
     "@modelcontextprotocol/client": "2.4.0",
     "@modelcontextprotocol/server": "2.4.0",
     "@types/node": "22.15.21",

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.2: each kit's "what you should see" now carries everything its page says, including how long a reply takes and how to render Learn's Markdown and math, and the starter files are the repository's current ones.
+
 ## 0.1.1
 
 - The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.1, with docs of November 28, 2026: the **A tutor for my class** recipe is now one of the verified kits, with its prompt, its check and its finished checkpoint folder, and the guide adds how long sessions work.
