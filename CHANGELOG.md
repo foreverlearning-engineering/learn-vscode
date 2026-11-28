@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.1, with docs of November 28, 2026: the **A tutor for my class** recipe is now one of the verified kits, with its prompt, its check and its finished checkpoint folder, and the guide adds how long sessions work.
+
 ## 0.1.0
 
 The first release.
