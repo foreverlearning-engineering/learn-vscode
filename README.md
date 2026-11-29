@@ -18,10 +18,11 @@ Nothing else to install: no Node.js, no npm, no configuration file. The extensio
 
 | Tool | Needs your key | What it does |
 | --- | --- | --- |
-| `learn_kits`, `learn_kit` | no | The Build with Learn kits: each kit's prompt word for word, what the finished app should show, and its finished checkpoint folder. |
+| `learn_kit` | no | The Build with Learn kits: with no kit, every kit; with a kit id, that kit's prompt word for word, what the finished app should show, and its finished checkpoint folder. |
 | `learn_guide` | no | The Learn integration guide, whole or by topic, and its runnable examples. |
 | `learn_contract` | no | The OpenAPI contract: every operation, or one operation with its schemas filled in. |
-| `learn_starter_file` | no | One file of a kit's checkpoint folder in `learn-tutor-starter` (MIT). |
+| `learn_starter_file` | no | The files of a kit's checkpoint folder in `learn-tutor-starter` (MIT): with only `kit`, the folder's file list and the starter commit; with `path`, one file. |
+| `learn_search` | no | Plain-words search across the guide, the other pages, the contract's operations, the examples, the kits and their checkpoint files. Each match names the call that reads it. |
 | `learn_test_turn` | yes | One real test turn, with the cost stated first and your agreement required. |
 | `learn_lookup_request` | yes | Looks up a turn by its request id. Free. |
 

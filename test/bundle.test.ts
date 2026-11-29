@@ -68,7 +68,7 @@ test('the shipped extension activates, registers its provider and serves the Lea
   try {
     const tools = (await client.listTools()).tools.map((t) => t.name);
     assert.ok(tools.includes('learn_kit') && tools.includes('learn_test_turn'));
-    const kits = await client.callTool({ name: 'learn_kits', arguments: {} }) as { content: { text: string }[] };
+    const kits = await client.callTool({ name: 'learn_kit', arguments: {} }) as { content: { text: string }[] };
     assert.match(kits.content[0].text, /01-first-tutor/);
     assert.match(stderr, /settings from VS Code, no key: docs only/);
 

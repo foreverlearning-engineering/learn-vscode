@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.10
+
+- The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.10. `learn_kit` now lists every kit when called with no kit and reads one with a kit id (`learn_kits` is gone). New `learn_search` finds guide sections, pages, contract operations, examples, kits and checkpoint files by plain words, each with the call that reads it. `learn_starter_file` lists a kit's checkpoint folder when given only the kit. The docs, re-read from the developer site on November 29, 2026, now carry the changelog and the Performance page's "Fast and safe, on every turn." notice.
+
 ## 0.1.9
 
 - The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.9, with docs re-read from the developer site on November 29, 2026: most turns take under 6 seconds, as the Performance page, the guide's timing section and every kit check now say, the Performance page's new By turn type and Edge cases sections, and learn-tutor-starter's current READMEs.

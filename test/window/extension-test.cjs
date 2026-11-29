@@ -27,7 +27,7 @@ exports.run = async function run() {
 
     // VS Code adds a provider's servers to its list on a 500 ms timer (McpService.updateCollectedServers),
     // so a start right after activation can find no server yet. Start again until the tools appear.
-    const learnTools = () => vscode.lm.tools.filter((t) => /learn_(kits|kit|guide|contract|starter_file|test_turn|lookup_request)$/.test(t.name));
+    const learnTools = () => vscode.lm.tools.filter((t) => /learn_(kit|guide|contract|starter_file|search|test_turn|lookup_request)$/.test(t.name));
     let tools = [];
     const startedAt = Date.now();
     for (let attempt = 1; attempt <= 40 && tools.length < 7; attempt++) {
@@ -41,9 +41,9 @@ exports.run = async function run() {
           + vscode.lm.tools.map((t) => t.name).filter((n) => /mcp|learn/i.test(n)).slice(0, 20).join(', '));
     if (tools.length < 7) throw new Error('the Learn tools never appeared');
 
-    const kits = tools.find((t) => t.name.endsWith('learn_kits'));
+    const kits = tools.find((t) => t.name.endsWith('learn_kit'));
     const kitsText = textOf(await vscode.lm.invokeTool(kits.name, { input: {}, toolInvocationToken: undefined }));
-    step('learn_kits answers through VS Code', /01-first-tutor/.test(kitsText), kitsText.slice(0, 300));
+    step('learn_kit with no kit answers through VS Code', /01-first-tutor/.test(kitsText), kitsText.slice(0, 300));
 
     // Without confirm, learn_test_turn sends no turn: with no key it says so; with a key it makes
     // only the free catalog read and returns the cost preview.

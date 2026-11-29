@@ -23,7 +23,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const runtime = process.env.LEARN_TEST_RUNTIME || process.execPath;
 const extensionPath = process.env.LEARN_TEST_EXTENSION_PATH || root;
 const snapshot = JSON.parse(readFileSync(join(extensionPath, 'dist', 'snapshot', 'learn-docs.json'), 'utf8')) as SnapshotKits;
-const TOOLS = ['learn_contract', 'learn_guide', 'learn_kit', 'learn_kits', 'learn_lookup_request', 'learn_starter_file', 'learn_test_turn'];
+const TOOLS = ['learn_contract', 'learn_guide', 'learn_kit', 'learn_lookup_request', 'learn_search', 'learn_starter_file', 'learn_test_turn'];
 
 let mock: Mock;
 let handoff: Handoff;
@@ -154,7 +154,7 @@ test('a server with the wrong token gets nothing, and still serves the docs', as
   const unreachable = (await s.call('learn_test_turn', { message: 'hi', confirm: true })).text;
   assert.match(unreachable, /^No Learn API key is set/);
   assert.match(unreachable, /could not reach VS Code .* restart the Learn API server/s);
-  assert.match((await s.call('learn_kits')).text, /01-first-tutor/);
+  assert.match((await s.call('learn_kit')).text, /01-first-tutor/);
   assert.equal(mock.requests.length, 0);
   await s.close();
 });
@@ -165,7 +165,7 @@ test('a server started from a stale cached definition (no handoff listening) sti
   await gone.close();
   const s = await start({ launch });
   await s.logged(/could not be reached/);
-  assert.match((await s.call('learn_kits')).text, /01-first-tutor/);
+  assert.match((await s.call('learn_kit')).text, /01-first-tutor/);
   assert.match((await s.call('learn_test_turn', { message: 'hi', confirm: true })).text, /No Learn API key is set.*restart the Learn API server/s);
   await s.close();
 });
