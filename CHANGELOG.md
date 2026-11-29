@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.9
+
+- The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.9, with docs re-read from the developer site on November 29, 2026: most turns take under 6 seconds, as the Performance page, the guide's timing section and every kit check now say, the Performance page's new By turn type and Edge cases sections, and learn-tutor-starter's current READMEs.
+
 ## 0.1.8
 
 - The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.8, with docs re-read from the developer site on November 29, 2026: the guide's new section on how Learn uses your content, the turn section as the guide now words it, and the Performance page's section on checked-first replies.
