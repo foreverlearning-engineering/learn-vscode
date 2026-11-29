@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7
+
+- The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.7: the kits' finished checkpoint files are learn-tutor-starter's current ones, which show the reply at `display_complete` and act on the safety status when it arrives.
+
 ## 0.1.6
 
 - The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.6, with docs of November 29, 2026: the guide's turn, safety and timing sections say the reply and its safety status now arrive early, several seconds before the turn is done, and the test turn reports a raised safety level when Learn sends one.
