@@ -2,7 +2,7 @@
   "name": "learn-api",
   "displayName": "Learn API",
   "description": "Build a complete learning system into your app. Other AI answers; Learn teaches. Your coding assistant reads the Learn docs and verified starter kits as it builds, and you can try a live turn with your own key.",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "publisher": "foreverlearning",
   "license": "MIT",
   "type": "module",
@@ -125,7 +125,7 @@
     "inspect": "node scripts/inspect-vsix.mjs"
   },
   "devDependencies": {
-    "@foreverlearning/learn-mcp": "0.1.7",
+    "@foreverlearning/learn-mcp": "0.1.8",
     "@modelcontextprotocol/client": "2.4.0",
     "@modelcontextprotocol/server": "2.4.0",
     "@types/node": "22.15.21",

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.8
+
+- The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.8, with docs re-read from the developer site on November 29, 2026: the guide's new section on how Learn uses your content, the turn section as the guide now words it, and the Performance page's section on checked-first replies.
+
 ## 0.1.7
 
 - The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.7: the kits' finished checkpoint files are learn-tutor-starter's current ones, which show the reply at `display_complete` and act on the safety status when it arrives.
