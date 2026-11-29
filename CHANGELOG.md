@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6
+
+- The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.6, with docs of November 29, 2026: the guide's turn, safety and timing sections say the reply and its safety status now arrive early, several seconds before the turn is done, and the test turn reports a raised safety level when Learn sends one.
+
 ## 0.1.5
 
 - The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.5: your assistant can now read the developer site's pricing page (both APIs) and integration security page, with `learn_guide` and `page: "pricing"` or `page: "security"`, beside the performance page.
