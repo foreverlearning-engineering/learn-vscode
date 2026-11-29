@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4
+
+- A new description and README opening. The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.4, the same docs (November 29, 2026) and code as 0.1.3 with its new package description.
+
 ## 0.1.3
 
 - The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.3, with docs of November 29, 2026: the turn times as the developer site now publishes them, and the performance page (what to expect from turn times, and how to design the wait), which your assistant reads with `learn_guide` and `page: "performance"`.

@@ -2,7 +2,9 @@
 
 **Other AI answers. Learn teaches.**
 
-The Learn API gives each learner a hint toward their next step, not the answer. This extension puts it in VS Code chat. Ask your coding assistant to "add a tutor to this app", and it reads the Learn API's own guide and contract, follows a Build with Learn kit whose prompt we verify before we publish it, and sends a test turn with your key to show you Learn's reply.
+The Learn API is the learning system you build into your product: four kinds of help, memory across sessions, and a safety status and record on every turn. AI tutors fail learners in over 100 ways; Learn fixes every one of them.
+
+This extension puts it in VS Code chat. Ask your coding assistant to "add a tutor to this app", and it reads the Learn API's own guide and contract, follows a Build with Learn kit whose prompt we verify before we publish it, and sends a test turn with your key to show you Learn's reply.
 
 ## Install
 
