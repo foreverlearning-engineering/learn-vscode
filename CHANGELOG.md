@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5
+
+- The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.5: your assistant can now read the developer site's pricing page (both APIs) and integration security page, with `learn_guide` and `page: "pricing"` or `page: "security"`, beside the performance page.
+
 ## 0.1.4
 
 - A new description and README opening. The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.4, the same docs (November 29, 2026) and code as 0.1.3 with its new package description.
