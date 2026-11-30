@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.13
+
+- The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.13, with docs re-read from the developer site on November 30, 2026: the revised prompts for steps 1, 2 and 5, A tutor for my class and Embed (Class now says about 20 minutes), 100 free attempts in every workspace, "Put the task in the session setup" in the guide, and the normal-rate note in the Performance page's Edge cases. `learn_search`, `learn_guide` and `learn_starter_file` say when to use each: search when you don't know where something lives, the guide for the runnable examples, the starter file tool for a kit's finished checkpoint files. The README says 100 free test attempts.
+
 ## 0.1.10
 
 - The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.10. `learn_kit` now lists every kit when called with no kit and reads one with a kit id (`learn_kits` is gone). New `learn_search` finds guide sections, pages, contract operations, examples, kits and checkpoint files by plain words, each with the call that reads it. `learn_starter_file` lists a kit's checkpoint folder when given only the kit. The docs, re-read from the developer site on November 29, 2026, now carry the changelog and the Performance page's "Fast and safe, on every turn." notice.
