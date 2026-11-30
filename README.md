@@ -2,6 +2,8 @@
 
 **Other AI answers. Learn teaches.**
 
+The learning system you build into your app, running on our Cognitive Operating System. Four kinds of help, learner memory and safety come built in, with every word checked first.
+
 The Learn API is the learning system you build into your product: four kinds of help, memory across sessions, and a safety status and record on every turn. AI tutors fail learners in over 100 ways; Learn fixes every one of them.
 
 This extension puts it in VS Code chat. Ask your coding assistant to "add a tutor to this app", and it reads the Learn API's own guide and contract, follows a Build with Learn kit whose prompt we verify before we publish it, and sends a test turn with your key to show you Learn's reply.
