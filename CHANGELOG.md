@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.17
+
+- The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.17, with docs re-read from the developer site on December 1, 2026. The guide gains "Give learners a path to a person": an "Ask a person" or "Flag this reply" control with every reply, what to do at each safety level, what to give the person who reviews, and keeping the learner's next step honest. `learn_search` now ranks the newest changelog entry on a subject above the older ones it updates, so "free attempts" answers the 100 free attempts entry first.
+
 ## 0.1.13
 
 - The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.13, with docs re-read from the developer site on November 30, 2026: the revised prompts for steps 1, 2 and 5, A tutor for my class and Embed (Class now says about 20 minutes), 100 free attempts in every workspace, "Put the task in the session setup" in the guide, and the normal-rate note in the Performance page's Edge cases. `learn_search`, `learn_guide` and `learn_starter_file` say when to use each: search when you don't know where something lives, the guide for the runnable examples, the starter file tool for a kit's finished checkpoint files. The README says 100 free test attempts.
