@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.19
+
+- The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.19, with docs re-read from the developer site on December 7, 2026, after the Safety API and Memory API release. The guide gains "The workspace profile": what Add to the workspace profile shares after every turn and at each closeout, never anyone's words, and how Use the workspace profile reads it back. The learner id section says the Learn and Conversations Sandboxes never join the workspace profile. The contract files and the runnable examples README are the current ones.
+
 ## 0.1.18
 
 - The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.18, with docs re-read from the developer site on December 5, 2026. The guide's error table gains `409 SESSION_BUSY`, `409 DEVELOPER_ERASE_IN_PROGRESS`, `429 DEVELOPER_SANDBOX_LIMIT`, `429 DEVELOPER_MISUSE_COOLDOWN` and `403 DEVELOPER_MISUSE_REVIEW_REQUIRED`, with clearer 401, 403 and 429 rows. The guide also says what you'll see when a message arrives before the earlier turn is done, when a learner's next session starts while an earlier one is open, and when an `error` event arrives after the reply is on screen, how long a request can be recovered, and how uploads, new learners and `setup.posture` behave. `learn_search` answers a code such as `SESSION_BUSY` with the error table first, and the "Four kinds of help" table now lists all four kinds.
