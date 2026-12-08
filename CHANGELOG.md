@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.20
+
+- The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.20, with docs re-read from the developer site on December 8, 2026. The security page says each workspace stores its content at rest in one region, the United States or Canada, chosen when you create the workspace, and the shared runtime contract files are the current ones.
+
 ## 0.1.19
 
 - The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.19, with docs re-read from the developer site on December 7, 2026, after the Safety API and Memory API release. The guide gains "The workspace profile": what Add to the workspace profile shares after every turn and at each closeout, never anyone's words, and how Use the workspace profile reads it back. The learner id section says the Learn and Conversations Sandboxes never join the workspace profile. The contract files and the runnable examples README are the current ones.
