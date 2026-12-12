@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.21
+
+- The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.21, with docs re-read from the developer site on December 12, 2026. The workspace profile section now says what your tutor receives from a learner's earlier sessions and from your other products, when it receives it, and what it never receives.
+
 ## 0.1.20
 
 - The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.20, with docs re-read from the developer site on December 8, 2026. The security page says each workspace stores its content at rest in one region, the United States or Canada, chosen when you create the workspace, and the shared runtime contract files are the current ones.
