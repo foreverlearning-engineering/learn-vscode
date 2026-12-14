@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.22
+
+- The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.22, with docs re-read from the developer site on December 14, 2026. The guide now says how your tutor can see what a learner is doing in your app, under an agreement that includes it, whose pause a refusal is about, and what an erase deletes.
+
 ## 0.1.21
 
 - The bundled Learn MCP server is `@foreverlearning/learn-mcp` 0.1.21, with docs re-read from the developer site on December 12, 2026. The workspace profile section now says what your tutor receives from a learner's earlier sessions and from your other products, when it receives it, and what it never receives.
